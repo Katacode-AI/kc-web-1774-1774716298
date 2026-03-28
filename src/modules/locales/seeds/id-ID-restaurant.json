@@ -1,0 +1,19 @@
+[
+  { "id": "nasi-goreng", "name": "Nasi Goreng Spesial", "description": "Nasi goreng dengan telur, ayam suwir, dan acar", "price": 25000, "category": "Nasi", "image": "🍳", "dietary": [], "available": true },
+  { "id": "nasi-uduk", "name": "Nasi Uduk Komplit", "description": "Nasi uduk dengan lauk pauk lengkap, bawang goreng, dan kerupuk", "price": 20000, "category": "Nasi", "image": "🍚", "dietary": [], "available": true },
+  { "id": "nasi-padang", "name": "Nasi Padang", "description": "Nasi dengan rendang, gulai, dan sayur balado", "price": 35000, "category": "Nasi", "image": "🍛", "dietary": [], "available": true },
+  { "id": "sate-ayam", "name": "Sate Ayam Madura", "description": "Sate ayam 10 tusuk dengan bumbu kacang dan lontong", "price": 30000, "category": "Sate & Bakar", "image": "🍢", "dietary": [], "available": true },
+  { "id": "sate-kambing", "name": "Sate Kambing", "description": "Sate daging kambing muda 10 tusuk, bumbu kecap", "price": 40000, "category": "Sate & Bakar", "image": "🍖", "dietary": [], "available": true },
+  { "id": "rendang", "name": "Rendang Sapi", "description": "Daging sapi dimasak dengan santan dan rempah khas Padang", "price": 45000, "category": "Lauk Utama", "image": "🥩", "dietary": [], "available": true },
+  { "id": "soto-betawi", "name": "Soto Betawi", "description": "Soto sapi berkuah santan dengan emping dan acar", "price": 30000, "category": "Soto & Sup", "image": "🍲", "dietary": [], "available": true },
+  { "id": "bakso", "name": "Bakso Malang", "description": "Bakso sapi jumbo, tahu bakso, dan mie dalam kuah bening", "price": 22000, "category": "Soto & Sup", "image": "🥣", "dietary": [], "available": true },
+  { "id": "gado-gado", "name": "Gado-Gado Jakarta", "description": "Sayuran rebus, lontong, dan telur dengan bumbu kacang kental", "price": 20000, "category": "Vegetarian", "image": "🥗", "dietary": ["vegetarian"], "available": true },
+  { "id": "mie-goreng", "name": "Mie Goreng Spesial", "description": "Mie goreng dengan ayam, sayuran, dan telur mata sapi", "price": 22000, "category": "Mie", "image": "🍜", "dietary": [], "available": true },
+  { "id": "ayam-geprek", "name": "Ayam Geprek Sambal Bawang", "description": "Ayam goreng crispy digeprek dengan sambal bawang pedas", "price": 28000, "category": "Lauk Utama", "image": "🍗", "dietary": ["spicy"], "available": true },
+  { "id": "pecel-lele", "name": "Pecel Lele Lalapan", "description": "Lele goreng garing dengan sambal terasi, nasi, dan lalapan", "price": 20000, "category": "Lauk Utama", "image": "🐟", "dietary": ["spicy"], "available": true },
+  { "id": "batagor", "name": "Batagor Bandung", "description": "Bakso tahu goreng dengan saus kacang dan kecap", "price": 18000, "category": "Jajanan", "image": "🥟", "dietary": [], "available": true },
+  { "id": "es-teh-manis", "name": "Es Teh Manis", "description": "Teh manis dingin segar", "price": 5000, "category": "Minuman", "image": "🍵", "dietary": ["vegetarian"], "available": true },
+  { "id": "es-jeruk", "name": "Es Jeruk Peras", "description": "Jeruk peras segar dengan es batu", "price": 10000, "category": "Minuman", "image": "🍊", "dietary": ["vegetarian"], "available": true },
+  { "id": "jus-alpukat", "name": "Jus Alpukat", "description": "Jus alpukat segar dengan susu coklat", "price": 18000, "category": "Minuman", "image": "🥑", "dietary": ["vegetarian"], "available": true },
+  { "id": "es-campur", "name": "Es Campur", "description": "Es campur dengan berbagai buah, nata de coco, dan cincau", "price": 15000, "category": "Minuman", "image": "🍧", "dietary": ["vegetarian"], "available": true }
+]

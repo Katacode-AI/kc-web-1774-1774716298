@@ -1,0 +1,14 @@
+{
+  "id": "commerce/cart",
+  "name_id": "Keranjang",
+  "name_en": "Cart",
+  "emoji": "🛒",
+  "type": "page",
+  "route": "/cart",
+  "navLabel_id": "Keranjang",
+  "navLabel_en": "Cart",
+  "requires": ["core/store"],
+  "provides": ["cart-view"],
+  "compatibleWith": ["commerce/*", "restaurant/*", "service/*"],
+  "category": "commerce"
+}

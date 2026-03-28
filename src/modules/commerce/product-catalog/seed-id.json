@@ -1,0 +1,8 @@
+[
+  {"id":"p1","name":"Batik Pekalongan","price":185000,"category":"pakaian","image":"👘","description":"Batik tulis asli Pekalongan, motif pesisir, warna cerah"},
+  {"id":"p2","name":"Sepatu Lokal","price":275000,"category":"alas kaki","image":"👟","description":"Sepatu kulit handmade, nyaman dipakai seharian"},
+  {"id":"p3","name":"Tas Anyaman","price":95000,"category":"aksesori","image":"👜","description":"Tas anyaman rotan, cocok untuk belanja & jalan-jalan"},
+  {"id":"p4","name":"Kain Tenun","price":320000,"category":"pakaian","image":"🧵","description":"Kain tenun NTT, motif tradisional, 2m x 1m"},
+  {"id":"p5","name":"Sandal Jepit Premium","price":65000,"category":"alas kaki","image":"🩴","description":"Sandal karet kualitas premium, anti selip"},
+  {"id":"p6","name":"Topi Rotan","price":45000,"category":"aksesori","image":"🎩","description":"Topi anyaman rotan, cocok outdoor"}
+]

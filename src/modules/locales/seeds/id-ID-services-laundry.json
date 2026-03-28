@@ -1,0 +1,82 @@
+{
+  "services": [
+    {
+      "id": "svc-laundry-001",
+      "name": "Cuci Reguler",
+      "name_en": "Regular Wash",
+      "category": "Cuci",
+      "price": 6000,
+      "priceUnit": "per kg",
+      "duration": 2,
+      "durationUnit": "hari",
+      "description": "Cuci dan kering standar, 2-3 hari pengerjaan.",
+      "emoji": "🧺",
+      "available": true
+    },
+    {
+      "id": "svc-laundry-002",
+      "name": "Cuci Express",
+      "name_en": "Express Wash",
+      "category": "Cuci",
+      "price": 12000,
+      "priceUnit": "per kg",
+      "duration": 1,
+      "durationUnit": "hari",
+      "description": "Cuci kilat selesai dalam 1 hari (order sebelum jam 10 pagi).",
+      "emoji": "⚡",
+      "available": true
+    },
+    {
+      "id": "svc-laundry-003",
+      "name": "Dry Clean",
+      "name_en": "Dry Cleaning",
+      "category": "Dry Clean",
+      "price": 35000,
+      "priceUnit": "per item",
+      "duration": 3,
+      "durationUnit": "hari",
+      "description": "Dry clean khusus pakaian formal, jas, dan bahan sensitif.",
+      "emoji": "👔",
+      "available": true
+    },
+    {
+      "id": "svc-laundry-004",
+      "name": "Setrika Saja",
+      "name_en": "Ironing Only",
+      "category": "Setrika",
+      "price": 4000,
+      "priceUnit": "per item",
+      "duration": 1,
+      "durationUnit": "hari",
+      "description": "Setrika rapi untuk pakaian yang sudah dicuci.",
+      "emoji": "🫣",
+      "available": true
+    },
+    {
+      "id": "svc-laundry-005",
+      "name": "Cuci Sepatu",
+      "name_en": "Shoe Cleaning",
+      "category": "Sepatu",
+      "price": 45000,
+      "priceUnit": "per pasang",
+      "duration": 2,
+      "durationUnit": "hari",
+      "description": "Cuci bersih dan rapikan sepatu sneakers, kulit, dan kanvas.",
+      "emoji": "👟",
+      "available": true
+    },
+    {
+      "id": "svc-laundry-006",
+      "name": "Cuci Karpet",
+      "name_en": "Carpet Cleaning",
+      "category": "Karpet",
+      "price": 15000,
+      "priceUnit": "per m²",
+      "duration": 3,
+      "durationUnit": "hari",
+      "description": "Cuci bersih karpet dengan mesin khusus, bebas bau dan tungau.",
+      "emoji": "🏠",
+      "available": true
+    }
+  ]
+}

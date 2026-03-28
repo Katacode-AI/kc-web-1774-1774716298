@@ -1,0 +1,14 @@
+{
+  "id": "commerce/product-catalog",
+  "name_id": "Katalog Produk",
+  "name_en": "Product Catalog",
+  "emoji": "🏪",
+  "type": "page",
+  "route": "/products",
+  "navLabel_id": "Produk",
+  "navLabel_en": "Products",
+  "requires": ["core/store"],
+  "provides": ["product-catalog"],
+  "compatibleWith": ["commerce/*"],
+  "category": "commerce"
+}

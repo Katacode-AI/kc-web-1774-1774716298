@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/pricing",
+  "name_id": "Manajemen Harga",
+  "name_en": "Pricing Management",
+  "emoji": "💰",
+  "type": "page",
+  "route": "/dashboard/pricing",
+  "navLabel_id": "Harga",
+  "navLabel_en": "Pricing",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["pricing"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

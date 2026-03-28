@@ -1,0 +1,14 @@
+{
+  "id": "marketing/announcement-banner",
+  "name_id": "Banner Pengumuman",
+  "name_en": "Announcement Banner",
+  "emoji": "📢",
+  "type": "widget",
+  "route": null,
+  "navLabel_id": null,
+  "navLabel_en": null,
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["announcement-banner"],
+  "compatibleWith": ["*"],
+  "category": "marketing"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "marketing/feedback-survey",
+  "name_id": "Survei Ulasan",
+  "name_en": "Feedback Survey",
+  "emoji": "⭐",
+  "type": "widget",
+  "route": "/feedback",
+  "navLabel_id": "Ulasan",
+  "navLabel_en": "Feedback",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["feedback"],
+  "compatibleWith": ["*"],
+  "category": "marketing"
+}

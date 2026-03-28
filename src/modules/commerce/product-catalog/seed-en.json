@@ -1,0 +1,8 @@
+[
+  {"id":"p1","name":"Batik Pekalongan","name_en":"Pekalongan Batik","price":185000,"category":"clothing","image":"👘","description":"Authentic hand-drawn Pekalongan batik, coastal motifs, vibrant colors"},
+  {"id":"p2","name":"Sepatu Lokal","name_en":"Local Shoes","price":275000,"category":"footwear","image":"👟","description":"Handmade leather shoes, comfortable for all-day wear"},
+  {"id":"p3","name":"Tas Anyaman","name_en":"Woven Bag","price":95000,"category":"accessories","image":"👜","description":"Rattan woven bag, great for shopping and outings"},
+  {"id":"p4","name":"Kain Tenun","name_en":"Woven Fabric","price":320000,"category":"clothing","image":"🧵","description":"NTT woven fabric, traditional motifs, 2m x 1m"},
+  {"id":"p5","name":"Sandal Jepit Premium","name_en":"Premium Flip Flops","price":65000,"category":"footwear","image":"🩴","description":"Premium rubber sandals, anti-slip quality"},
+  {"id":"p6","name":"Topi Rotan","name_en":"Rattan Hat","price":45000,"category":"accessories","image":"🎩","description":"Rattan woven hat, great for outdoor activities"}
+]

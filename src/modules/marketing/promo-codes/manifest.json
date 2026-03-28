@@ -1,0 +1,14 @@
+{
+  "id": "marketing/promo-codes",
+  "name_id": "Kode Promo",
+  "name_en": "Promo Codes",
+  "emoji": "🎫",
+  "type": "widget",
+  "route": "/promo-codes",
+  "navLabel_id": "Kode Promo",
+  "navLabel_en": "Promo Codes",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["promo-codes"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "marketing"
+}

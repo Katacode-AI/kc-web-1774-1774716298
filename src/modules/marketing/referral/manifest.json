@@ -1,0 +1,14 @@
+{
+  "id": "marketing/referral",
+  "name_id": "Referral Teman",
+  "name_en": "Refer a Friend",
+  "emoji": "🤝",
+  "type": "widget",
+  "route": "/referral",
+  "navLabel_id": "Referral",
+  "navLabel_en": "Referral",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["referral"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "marketing"
+}

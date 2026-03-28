@@ -1,0 +1,19 @@
+[
+  { "id": "chicken-adobo", "name": "Chicken Adobo", "description": "Tender chicken braised in vinegar, soy sauce, garlic, and bay leaves", "price": 180, "category": "Ulam", "image": "🍗", "dietary": [], "available": true },
+  { "id": "pork-sinigang", "name": "Sinigang na Baboy", "description": "Pork ribs in sour tamarind broth with kangkong and radish", "price": 200, "category": "Sabaw", "image": "🍲", "dietary": [], "available": true },
+  { "id": "lechon-kawali", "name": "Lechon Kawali", "description": "Deep-fried crispy pork belly served with liver sauce and rice", "price": 220, "category": "Ulam", "image": "🥩", "dietary": [], "available": true },
+  { "id": "kare-kare", "name": "Kare-Kare", "description": "Oxtail and tripe in rich peanut sauce, served with bagoong", "price": 280, "category": "Ulam", "image": "🥜", "dietary": [], "available": true },
+  { "id": "chicken-inasal", "name": "Chicken Inasal", "description": "Bacolod-style grilled chicken marinated in calamansi and spices", "price": 185, "category": "Inihaw", "image": "🍗", "dietary": [], "available": true },
+  { "id": "sisig", "name": "Sizzling Sisig", "description": "Chopped pork face and chicken liver on a hot sizzling plate", "price": 220, "category": "Pulutan", "image": "🔥", "dietary": [], "available": true },
+  { "id": "bulalo", "name": "Bulalo", "description": "Beef shank and marrow bone slow-cooked in clear broth with corn", "price": 320, "category": "Sabaw", "image": "🍖", "dietary": [], "available": true },
+  { "id": "pancit-palabok", "name": "Pancit Palabok", "description": "Rice noodles topped with shrimp sauce, pork, shrimp, and hard-boiled egg", "price": 160, "category": "Pansit", "image": "🍜", "dietary": [], "available": true },
+  { "id": "pancit-canton", "name": "Pancit Canton", "description": "Stir-fried egg noodles with vegetables, pork, and shrimp", "price": 150, "category": "Pansit", "image": "🥡", "dietary": [], "available": true },
+  { "id": "tinola", "name": "Tinolang Manok", "description": "Chicken soup with ginger, green papaya, and chili leaves", "price": 180, "category": "Sabaw", "image": "🍵", "dietary": [], "available": true },
+  { "id": "bicol-express", "name": "Bicol Express", "description": "Pork cooked in creamy coconut milk with lots of chili and shrimp paste", "price": 200, "category": "Ulam", "image": "🌶️", "dietary": ["spicy"], "available": true },
+  { "id": "crispy-pata", "name": "Crispy Pata", "description": "Deep-fried whole pork leg, super crispy outside and tender inside", "price": 350, "category": "Ulam", "image": "🦵", "dietary": [], "available": true },
+  { "id": "laing", "name": "Laing (Bicol)", "description": "Taro leaves cooked in coconut milk with chili and pork", "price": 160, "category": "Ulam", "image": "🥬", "dietary": ["spicy"], "available": true },
+  { "id": "halo-halo", "name": "Halo-Halo Special", "description": "Shaved ice dessert with leche flan, ube ice cream, and various sweets", "price": 150, "category": "Dessert", "image": "🍧", "dietary": ["vegetarian"], "available": true },
+  { "id": "buko-juice", "name": "Buko Juice", "description": "Fresh young coconut water with coconut meat strips", "price": 80, "category": "Drinks", "image": "🥥", "dietary": ["vegetarian"], "available": true },
+  { "id": "sago-gulaman", "name": "Sago't Gulaman", "description": "Brown sugar syrup drink with tapioca pearls and jelly cubes", "price": 55, "category": "Drinks", "image": "🧋", "dietary": ["vegetarian"], "available": true },
+  { "id": "calamansi-juice", "name": "Calamansi Juice", "description": "Fresh squeezed Philippine lime juice, sweet or salted to taste", "price": 60, "category": "Drinks", "image": "🍋", "dietary": ["vegetarian"], "available": true }
+]

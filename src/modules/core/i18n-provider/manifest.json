@@ -1,0 +1,11 @@
+{
+  "id": "core/i18n-provider",
+  "name_id": "Bahasa",
+  "name_en": "Language",
+  "emoji": "🌐",
+  "type": "provider",
+  "requires": ["core/store"],
+  "provides": ["i18n"],
+  "compatibleWith": ["*"],
+  "category": "core"
+}

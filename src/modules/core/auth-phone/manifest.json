@@ -1,0 +1,12 @@
+{
+  "id": "core/auth-phone",
+  "name_id": "Login Telepon",
+  "name_en": "Phone Login",
+  "emoji": "📞",
+  "type": "page",
+  "route": "/login",
+  "requires": ["core/store"],
+  "provides": ["auth"],
+  "compatibleWith": ["*"],
+  "category": "core"
+}

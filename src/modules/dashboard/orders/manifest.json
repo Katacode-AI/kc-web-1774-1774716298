@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/orders",
+  "name_id": "Manajemen Pesanan",
+  "name_en": "Order Management",
+  "emoji": "📋",
+  "type": "page",
+  "route": "/dashboard/orders",
+  "navLabel_id": "Pesanan",
+  "navLabel_en": "Orders",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["orders-management"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

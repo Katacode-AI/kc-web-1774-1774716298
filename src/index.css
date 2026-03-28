@@ -1,0 +1,17 @@
+:root {
+  --primary: #78350F;
+  --secondary: #B45309;
+  --accent: #D97706;
+  --bg: #FFFBF5;
+  --text: #1C1917;
+  --card: #FEFCE8;
+  --border: #E7E5E4;
+  --text-muted: #78716C;
+  --white: #FFFFFF;
+  --error: #EF4444;
+  --success: #22C55E;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

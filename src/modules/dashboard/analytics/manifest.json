@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/analytics",
+  "name_id": "Analitik Penjualan",
+  "name_en": "Sales Analytics",
+  "emoji": "📊",
+  "type": "page",
+  "route": "/dashboard/analytics",
+  "navLabel_id": "Analitik",
+  "navLabel_en": "Analytics",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["analytics"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

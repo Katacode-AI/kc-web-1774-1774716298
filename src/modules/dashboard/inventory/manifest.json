@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/inventory",
+  "name_id": "Manajemen Stok",
+  "name_en": "Inventory Management",
+  "emoji": "📦",
+  "type": "page",
+  "route": "/dashboard/inventory",
+  "navLabel_id": "Inventaris",
+  "navLabel_en": "Inventory",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["inventory"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

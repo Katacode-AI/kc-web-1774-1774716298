@@ -1,0 +1,11 @@
+{
+  "id": "core/app-shell",
+  "name_id": "Tampilan Dasar",
+  "name_en": "App Shell",
+  "emoji": "📱",
+  "type": "provider",
+  "requires": ["core/store", "core/theme-provider"],
+  "provides": ["shell", "navigation"],
+  "compatibleWith": ["*"],
+  "category": "core"
+}

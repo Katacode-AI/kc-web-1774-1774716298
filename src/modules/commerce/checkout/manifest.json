@@ -1,0 +1,12 @@
+{
+  "id": "commerce/checkout",
+  "name_id": "Checkout",
+  "name_en": "Checkout",
+  "emoji": "📋",
+  "type": "page",
+  "route": "/checkout",
+  "requires": ["core/store"],
+  "provides": ["checkout"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "commerce"
+}

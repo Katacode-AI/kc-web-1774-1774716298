@@ -1,0 +1,146 @@
+{
+  "classes": [
+    {
+      "id": "cls-001",
+      "subject": "Matematika",
+      "teacher": "Bu Sari Dewi",
+      "day": "monday",
+      "time": "07:30",
+      "level": "SMP",
+      "room": "Ruang A",
+      "capacity": 15,
+      "enrolled": 12,
+      "emoji": "🔢"
+    },
+    {
+      "id": "cls-002",
+      "subject": "Bahasa Inggris",
+      "teacher": "Pak Budi Santoso",
+      "day": "monday",
+      "time": "09:00",
+      "level": "SMA",
+      "room": "Ruang B",
+      "capacity": 12,
+      "enrolled": 10,
+      "emoji": "🇬🇧"
+    },
+    {
+      "id": "cls-003",
+      "subject": "Fisika",
+      "teacher": "Pak Ahmad Fauzi",
+      "day": "tuesday",
+      "time": "07:30",
+      "level": "SMA",
+      "room": "Ruang A",
+      "capacity": 10,
+      "enrolled": 8,
+      "emoji": "⚛️"
+    },
+    {
+      "id": "cls-004",
+      "subject": "Kimia",
+      "teacher": "Bu Rina Hartati",
+      "day": "tuesday",
+      "time": "09:00",
+      "level": "SMA",
+      "room": "Ruang C",
+      "capacity": 10,
+      "enrolled": 9,
+      "emoji": "🧪"
+    },
+    {
+      "id": "cls-005",
+      "subject": "Matematika",
+      "teacher": "Bu Sari Dewi",
+      "day": "wednesday",
+      "time": "07:30",
+      "level": "SD",
+      "room": "Ruang B",
+      "capacity": 15,
+      "enrolled": 14,
+      "emoji": "🔢"
+    },
+    {
+      "id": "cls-006",
+      "subject": "Bahasa Indonesia",
+      "teacher": "Bu Wati Kusuma",
+      "day": "wednesday",
+      "time": "09:00",
+      "level": "SMP",
+      "room": "Ruang A",
+      "capacity": 12,
+      "enrolled": 7,
+      "emoji": "📖"
+    },
+    {
+      "id": "cls-007",
+      "subject": "Biologi",
+      "teacher": "Pak Hendra Putra",
+      "day": "thursday",
+      "time": "07:30",
+      "level": "SMA",
+      "room": "Ruang C",
+      "capacity": 10,
+      "enrolled": 6,
+      "emoji": "🌿"
+    },
+    {
+      "id": "cls-008",
+      "subject": "Bahasa Inggris",
+      "teacher": "Pak Budi Santoso",
+      "day": "friday",
+      "time": "09:00",
+      "level": "SD",
+      "room": "Ruang B",
+      "capacity": 15,
+      "enrolled": 11,
+      "emoji": "🇬🇧"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu-001",
+      "name": "Aditya Pratama",
+      "age": 14,
+      "parentName": "Bapak Yoga Pratama",
+      "parentPhone": "08123456789",
+      "address": "Jl. Mawar No. 5, Surabaya",
+      "classId": "cls-001",
+      "classes": ["cls-001", "cls-002"],
+      "package": "monthly"
+    },
+    {
+      "id": "stu-002",
+      "name": "Bunga Melati",
+      "age": 16,
+      "parentName": "Ibu Siti Melati",
+      "parentPhone": "08234567890",
+      "address": "Jl. Kenanga No. 12, Surabaya",
+      "classId": "cls-002",
+      "classes": ["cls-002", "cls-003", "cls-004"],
+      "package": "quarterly"
+    },
+    {
+      "id": "stu-003",
+      "name": "Cahya Purnama",
+      "age": 12,
+      "parentName": "Bapak Rudi Purnama",
+      "parentPhone": "08345678901",
+      "address": "Jl. Dahlia No. 8, Surabaya",
+      "classId": "cls-005",
+      "classes": ["cls-005"],
+      "package": "monthly"
+    },
+    {
+      "id": "stu-004",
+      "name": "Dina Rahayu",
+      "age": 15,
+      "parentName": "Ibu Ani Rahayu",
+      "parentPhone": "08456789012",
+      "address": "Jl. Anggrek No. 3, Surabaya",
+      "classId": "cls-003",
+      "classes": ["cls-003", "cls-007"],
+      "package": "monthly"
+    }
+  ]
+}

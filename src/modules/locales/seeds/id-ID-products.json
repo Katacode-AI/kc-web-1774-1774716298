@@ -1,0 +1,14 @@
+[
+  { "id": "batik-tulis-solo", "name": "Batik Tulis Solo", "description": "Batik tulis asli Solo dengan motif parang, 100% katun", "price": 350000, "category": "Batik", "image": "👘", "available": true },
+  { "id": "batik-cap-jogja", "name": "Batik Cap Jogja", "description": "Batik cap Yogyakarta motif kawung, kain premium", "price": 150000, "category": "Batik", "image": "🧣", "available": true },
+  { "id": "kemeja-batik-pria", "name": "Kemeja Batik Pria", "description": "Kemeja batik lengan panjang, cocok untuk formal dan kasual", "price": 250000, "category": "Pakaian", "image": "👔", "available": true },
+  { "id": "dress-batik-wanita", "name": "Dress Batik Wanita", "description": "Dress batik elegan untuk berbagai acara, ukuran S-XL", "price": 280000, "category": "Pakaian", "image": "👗", "available": true },
+  { "id": "tas-anyaman", "name": "Tas Anyaman Rotan", "description": "Tas anyaman rotan handmade, kuat dan stylish", "price": 180000, "category": "Aksesori", "image": "👜", "available": true },
+  { "id": "gelang-perak", "name": "Gelang Perak Bali", "description": "Gelang perak ukir khas Bali, bisa disesuaikan ukurannya", "price": 120000, "category": "Aksesori", "image": "💍", "available": true },
+  { "id": "sarung-tenun", "name": "Sarung Tenun NTT", "description": "Sarung tenun ikat tradisional Nusa Tenggara Timur", "price": 450000, "category": "Batik", "image": "🏮", "available": true },
+  { "id": "kain-tenun-lombok", "name": "Kain Tenun Sasak", "description": "Kain tenun Lombok dengan motif tradisional Sasak", "price": 380000, "category": "Batik", "image": "🎨", "available": true },
+  { "id": "sandal-kulit", "name": "Sandal Kulit Yogyakarta", "description": "Sandal kulit handmade dari pengrajin Yogyakarta", "price": 200000, "category": "Alas Kaki", "image": "👡", "available": true },
+  { "id": "dompet-kulit", "name": "Dompet Kulit Sapi", "description": "Dompet kulit sapi asli, banyak slot kartu", "price": 175000, "category": "Aksesori", "image": "👛", "available": true },
+  { "id": "kaos-distro", "name": "Kaos Motif Wayang", "description": "Kaos premium dengan desain wayang kulit modern, berbagai pilihan warna", "price": 95000, "category": "Pakaian", "image": "👕", "available": true },
+  { "id": "celana-batik", "name": "Celana Batik Santai", "description": "Celana batik longgar dan nyaman untuk sehari-hari", "price": 130000, "category": "Pakaian", "image": "👖", "available": true }
+]

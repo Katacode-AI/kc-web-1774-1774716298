@@ -1,0 +1,14 @@
+{
+  "id": "utility/dark-mode",
+  "name_id": "Mode Gelap",
+  "name_en": "Dark Mode",
+  "emoji": "🌙",
+  "type": "widget",
+  "route": null,
+  "navLabel_id": null,
+  "navLabel_en": null,
+  "requires": ["core/store"],
+  "provides": ["dark-mode"],
+  "compatibleWith": ["*"],
+  "category": "utility"
+}

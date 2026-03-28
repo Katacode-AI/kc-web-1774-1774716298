@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/expenses",
+  "name_id": "Catatan Pengeluaran",
+  "name_en": "Expense Tracking",
+  "emoji": "🧾",
+  "type": "page",
+  "route": "/dashboard/expenses",
+  "navLabel_id": "Pengeluaran",
+  "navLabel_en": "Expenses",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["expenses"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/overview",
+  "name_id": "Dashboard Utama",
+  "name_en": "Main Dashboard",
+  "emoji": "📈",
+  "type": "page",
+  "route": "/dashboard",
+  "navLabel_id": "Dashboard",
+  "navLabel_en": "Dashboard",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["dashboard"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

@@ -1,0 +1,162 @@
+{
+  "couriers": [
+    {
+      "id": "jne",
+      "name": "JNE",
+      "emoji": "🚚",
+      "description": "Jalur Nugraha Ekakurir — jaringan terluas di Indonesia",
+      "zones": {
+        "city": {
+          "rate": 7000,
+          "first": 1,
+          "next": 3500,
+          "days": "1-2",
+          "service": "REG"
+        },
+        "intercity": {
+          "rate": 9000,
+          "first": 1,
+          "next": 4000,
+          "days": "2-3",
+          "service": "REG"
+        },
+        "province": {
+          "rate": 12000,
+          "first": 1,
+          "next": 5000,
+          "days": "3-5",
+          "service": "REG"
+        }
+      },
+      "trackingUrl": "https://www.jne.co.id/id/tracking/trace/",
+      "popular": true
+    },
+    {
+      "id": "jnt",
+      "name": "J&T Express",
+      "emoji": "🟠",
+      "description": "J&T Express — pengiriman cepat seluruh Indonesia",
+      "zones": {
+        "city": {
+          "rate": 6000,
+          "first": 1,
+          "next": 3000,
+          "days": "1-2",
+          "service": "EZ"
+        },
+        "intercity": {
+          "rate": 8000,
+          "first": 1,
+          "next": 3500,
+          "days": "2-3",
+          "service": "EZ"
+        },
+        "province": {
+          "rate": 10000,
+          "first": 1,
+          "next": 4500,
+          "days": "3-5",
+          "service": "EZ"
+        }
+      },
+      "trackingUrl": "https://www.jet.co.id/track/",
+      "popular": true
+    },
+    {
+      "id": "sicepat",
+      "name": "SiCepat",
+      "emoji": "⚡",
+      "description": "SiCepat — layanan ekspres same-day di kota besar",
+      "zones": {
+        "city": {
+          "rate": 6500,
+          "first": 1,
+          "next": 3500,
+          "days": "1",
+          "service": "HALU"
+        },
+        "intercity": {
+          "rate": 8500,
+          "first": 1,
+          "next": 4000,
+          "days": "1-2",
+          "service": "HALU"
+        },
+        "province": {
+          "rate": 11000,
+          "first": 1,
+          "next": 5000,
+          "days": "2-4",
+          "service": "HALU"
+        }
+      },
+      "trackingUrl": "https://www.sicepat.com/checkAwb/",
+      "popular": false
+    },
+    {
+      "id": "pos",
+      "name": "Pos Indonesia",
+      "emoji": "📮",
+      "description": "Pos Indonesia — terpercaya sejak 1746",
+      "zones": {
+        "city": {
+          "rate": 5000,
+          "first": 1,
+          "next": 2500,
+          "days": "2-3",
+          "service": "Kilat Khusus"
+        },
+        "intercity": {
+          "rate": 7000,
+          "first": 1,
+          "next": 3000,
+          "days": "3-5",
+          "service": "Kilat Khusus"
+        },
+        "province": {
+          "rate": 9000,
+          "first": 1,
+          "next": 4000,
+          "days": "5-7",
+          "service": "Kilat Khusus"
+        }
+      },
+      "trackingUrl": "https://www.posindonesia.co.id/id/tracking/",
+      "popular": false
+    },
+    {
+      "id": "gosend",
+      "name": "GoSend",
+      "emoji": "💚",
+      "description": "GoSend — antar instan dalam kota via Gojek",
+      "zones": {
+        "city": {
+          "rate": 10000,
+          "first": 1,
+          "next": 5000,
+          "days": "Hari ini",
+          "service": "Instant"
+        },
+        "intercity": {
+          "rate": 25000,
+          "first": 1,
+          "next": 8000,
+          "days": "1",
+          "service": "SameDay"
+        },
+        "province": {
+          "rate": null,
+          "first": 1,
+          "next": null,
+          "days": "-",
+          "service": null
+        }
+      },
+      "trackingUrl": null,
+      "popular": true
+    }
+  ],
+  "freeShippingThreshold": 100000,
+  "insuranceRate": 0.002,
+  "packagingCost": 2000
+}

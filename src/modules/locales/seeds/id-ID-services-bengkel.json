@@ -1,0 +1,108 @@
+{
+  "services": [
+    {
+      "id": "svc-bengkel-001",
+      "name": "Ganti Oli Mesin",
+      "name_en": "Engine Oil Change",
+      "category": "Perawatan Rutin",
+      "price": 85000,
+      "priceUnit": "per kunjungan",
+      "duration": 30,
+      "durationUnit": "menit",
+      "description": "Ganti oli mesin + filter oli. Termasuk oli Shell Helix atau Castrol.",
+      "emoji": "🛢️",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-002",
+      "name": "Tune Up Mesin",
+      "name_en": "Engine Tune Up",
+      "category": "Tune Up",
+      "price": 250000,
+      "priceUnit": "per kunjungan",
+      "duration": 90,
+      "durationUnit": "menit",
+      "description": "Tune up lengkap: busi, filter udara, karburator/injeksi, throttle body.",
+      "emoji": "🔧",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-003",
+      "name": "Servis Rem",
+      "name_en": "Brake Service",
+      "category": "Keselamatan",
+      "price": 150000,
+      "priceUnit": "per kunjungan",
+      "duration": 60,
+      "durationUnit": "menit",
+      "description": "Cek dan servis sistem pengereman: kampas rem, kaliper, dan minyak rem.",
+      "emoji": "🛑",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-004",
+      "name": "Ganti Ban",
+      "name_en": "Tire Replacement",
+      "category": "Ban",
+      "price": 50000,
+      "priceUnit": "per ban (jasa)",
+      "duration": 30,
+      "durationUnit": "menit",
+      "description": "Jasa ganti ban, balancing, dan rotasi ban. Ban tersedia dari berbagai merk.",
+      "emoji": "🔄",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-005",
+      "name": "Servis AC Mobil",
+      "name_en": "Car AC Service",
+      "category": "AC",
+      "price": 350000,
+      "priceUnit": "per kunjungan",
+      "duration": 120,
+      "durationUnit": "menit",
+      "description": "Servis AC lengkap: freon, kompressor, kondensor, dan filter kabin.",
+      "emoji": "❄️",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-006",
+      "name": "Tune Up Motor",
+      "name_en": "Motorcycle Tune Up",
+      "category": "Motor",
+      "price": 120000,
+      "priceUnit": "per kunjungan",
+      "duration": 60,
+      "durationUnit": "menit",
+      "description": "Tune up motor lengkap: ganti oli, busi, filter udara, dan karburator.",
+      "emoji": "🏍️",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-007",
+      "name": "Cek Kelistrikan",
+      "name_en": "Electrical Inspection",
+      "category": "Kelistrikan",
+      "price": 100000,
+      "priceUnit": "per kunjungan",
+      "duration": 60,
+      "durationUnit": "menit",
+      "description": "Diagnosa dan perbaikan sistem kelistrikan: aki, alternator, starter.",
+      "emoji": "⚡",
+      "available": true
+    },
+    {
+      "id": "svc-bengkel-008",
+      "name": "Cuci Injeksi",
+      "name_en": "Injector Cleaning",
+      "category": "Tune Up",
+      "price": 200000,
+      "priceUnit": "per kunjungan",
+      "duration": 90,
+      "durationUnit": "menit",
+      "description": "Cuci dan kalibrasi injektor untuk performa mesin optimal dan irit BBM.",
+      "emoji": "🧹",
+      "available": true
+    }
+  ]
+}

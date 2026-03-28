@@ -1,0 +1,14 @@
+{
+  "id": "marketing/flash-sale",
+  "name_id": "Flash Sale",
+  "name_en": "Flash Sale",
+  "emoji": "⚡",
+  "type": "widget",
+  "route": "/flash-sale",
+  "navLabel_id": "Flash Sale",
+  "navLabel_en": "Flash Sale",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["flash-sale"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "marketing"
+}

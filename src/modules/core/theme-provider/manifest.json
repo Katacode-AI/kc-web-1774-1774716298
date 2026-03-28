@@ -1,0 +1,11 @@
+{
+  "id": "core/theme-provider",
+  "name_id": "Tema",
+  "name_en": "Theme",
+  "emoji": "🎨",
+  "type": "provider",
+  "requires": [],
+  "provides": ["theme"],
+  "compatibleWith": ["*"],
+  "category": "core"
+}

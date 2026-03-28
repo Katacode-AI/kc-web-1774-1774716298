@@ -1,0 +1,14 @@
+{
+  "id": "marketing/loyalty-stamps",
+  "name_id": "Kartu Stamp",
+  "name_en": "Loyalty Stamps",
+  "emoji": "🎟️",
+  "type": "widget",
+  "route": "/loyalty",
+  "navLabel_id": "Stamp Saya",
+  "navLabel_en": "My Stamps",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["loyalty"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "marketing"
+}

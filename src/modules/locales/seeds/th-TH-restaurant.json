@@ -1,0 +1,17 @@
+[
+  { "id": "pad-thai", "name": "ผัดไทย", "name_en": "Pad Thai", "description": "เส้นเล็กผัดกับกุ้ง ไข่ ถั่วงอก และเต้าหู้", "price": 80, "category": "อาหารจานเดียว", "image": "🍜", "dietary": [], "available": true },
+  { "id": "som-tam", "name": "ส้มตำไทย", "name_en": "Som Tam", "description": "ส้มตำมะละกอสดใส่กุ้งแห้ง ถั่วฝักยาว และมะเขือเทศ", "price": 60, "category": "ยำและสลัด", "image": "🥗", "dietary": ["spicy"], "available": true },
+  { "id": "tom-yum-goong", "name": "ต้มยำกุ้ง", "name_en": "Tom Yum Goong", "description": "ต้มยำกุ้งน้ำข้นรสจัดจ้าน ใส่เห็ด ข้าวโพดอ่อน", "price": 120, "category": "แกงและต้ม", "image": "🍲", "dietary": ["spicy"], "available": true },
+  { "id": "tom-kha-gai", "name": "ต้มข่าไก่", "name_en": "Tom Kha Gai", "description": "ต้มข่าไก่กะทิสดหอมกลิ่นข่า ตะไคร้ ใบมะกรูด", "price": 100, "category": "แกงและต้ม", "image": "🥘", "dietary": [], "available": true },
+  { "id": "khao-pad", "name": "ข้าวผัดกุ้ง", "name_en": "Khao Pad Goong", "description": "ข้าวผัดกุ้งสดใส่ไข่ ผักชี และมะนาว", "price": 85, "category": "อาหารจานเดียว", "image": "🍳", "dietary": [], "available": true },
+  { "id": "green-curry", "name": "แกงเขียวหวานไก่", "name_en": "Green Curry", "description": "แกงเขียวหวานไก่กะทิสดกลมกล่อม ใส่มะเขือ ใบโหระพา", "price": 100, "category": "แกงและต้ม", "image": "🍛", "dietary": [], "available": true },
+  { "id": "massaman-curry", "name": "แกงมัสมั่นเนื้อ", "name_en": "Massaman Curry", "description": "แกงมัสมั่นเนื้อใส่มันฝรั่ง ถั่วลิสง กะทิหนา", "price": 120, "category": "แกงและต้ม", "image": "🍲", "dietary": [], "available": true },
+  { "id": "pad-see-ew", "name": "ผัดซีอิ้วหมู", "name_en": "Pad See Ew", "description": "เส้นใหญ่ผัดซีอิ้วกับหมู ไข่ และผักคะน้า", "price": 80, "category": "อาหารจานเดียว", "image": "🍜", "dietary": [], "available": true },
+  { "id": "larb-moo", "name": "ลาบหมู", "name_en": "Larb Moo", "description": "ลาบหมูรสจัด ใส่ข้าวคั่ว สมุนไพรสด", "price": 90, "category": "ยำและสลัด", "image": "🥩", "dietary": ["spicy"], "available": true },
+  { "id": "khao-man-gai", "name": "ข้าวมันไก่", "name_en": "Khao Man Gai", "description": "ข้าวมันไก่ต้มน้ำซุปใสเครื่องเคียงน้ำจิ้มเต้าเจี้ยว", "price": 70, "category": "อาหารจานเดียว", "image": "🍗", "dietary": [], "available": true },
+  { "id": "kai-med-mamuang", "name": "ไก่ผัดเม็ดมะม่วงหิมพานต์", "name_en": "Kai Med Mamuang", "description": "ไก่ผัดเม็ดมะม่วงหิมพานต์กับพริกหวานและหัวหอม", "price": 100, "category": "อาหารจานเดียว", "image": "🍱", "dietary": [], "available": true },
+  { "id": "mango-sticky-rice", "name": "ข้าวเหนียวมะม่วง", "name_en": "Mango Sticky Rice", "description": "ข้าวเหนียวมูนกับมะม่วงสุกราดกะทิหวาน", "price": 70, "category": "ของหวาน", "image": "🥭", "dietary": ["vegetarian"], "available": true },
+  { "id": "thai-iced-tea", "name": "ชาไทยเย็น", "name_en": "Thai Iced Tea", "description": "ชาไทยสีส้มเข้มราดนมข้น", "price": 40, "category": "เครื่องดื่ม", "image": "🧋", "dietary": ["vegetarian"], "available": true },
+  { "id": "coconut-shake", "name": "น้ำมะพร้าว", "name_en": "Coconut Shake", "description": "น้ำมะพร้าวสดเย็นชื่นใจ", "price": 50, "category": "เครื่องดื่ม", "image": "🥥", "dietary": ["vegetarian"], "available": true },
+  { "id": "butterfly-pea-drink", "name": "น้ำอัญชัน", "name_en": "Butterfly Pea Drink", "description": "น้ำดอกอัญชันสีม่วงสวย ราดน้ำมะนาว", "price": 45, "category": "เครื่องดื่ม", "image": "💜", "dietary": ["vegetarian"], "available": true }
+]

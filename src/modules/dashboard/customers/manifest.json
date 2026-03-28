@@ -1,0 +1,14 @@
+{
+  "id": "dashboard/customers",
+  "name_id": "Manajemen Pelanggan",
+  "name_en": "Customer Management",
+  "emoji": "👥",
+  "type": "page",
+  "route": "/dashboard/customers",
+  "navLabel_id": "Pelanggan",
+  "navLabel_en": "Customers",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["customers"],
+  "compatibleWith": ["commerce/*", "restaurant/*"],
+  "category": "dashboard"
+}

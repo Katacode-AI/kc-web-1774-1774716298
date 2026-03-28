@@ -1,0 +1,14 @@
+{
+  "id": "restaurant/tipping",
+  "name_id": "Tips Digital",
+  "name_en": "Digital Tipping",
+  "emoji": "💰",
+  "type": "widget",
+  "route": "/tip",
+  "navLabel_id": "Beri Tips",
+  "navLabel_en": "Leave a Tip",
+  "requires": ["core/store", "core/adapter"],
+  "provides": ["tipping"],
+  "compatibleWith": ["restaurant/*", "service/*"],
+  "category": "restaurant"
+}
